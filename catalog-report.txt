@@ -1,6 +1,6 @@
-built 2026-11-01T11:15:43Z in 20s from https://qlever.cs.uni-freiburg.de/api/wikidata
-films kept: 77359 (min 5 Wikipedia languages); English title from Wikipedia for 110, Italian for 103
-per decade: 1880s 7, 1890s 214, 1900s 603, 1910s 4587, 1920s 4409, 1930s 3799, 1940s 3565, 1950s 5296, 1960s 5410, 1970s 5587, 1980s 5989, 1990s 7234, 2000s 11455, 2010s 13456, 2020s 5748
-top: Madagascar (2005); Forrest Gump (1994); Titanic (1997); The Fox and the Hound (1981); The Godfather (1972); The Lion King (1994); Avatar (2009); Bad Cat (2016); Snow White and the Seven Dwarfs (1937); The Little Mermaid (1989); Toy Story (1995); The Matrix (1999); Bambi (1942); Shrek (2001); Frozen (2013); Dumbo (1941); Spirited Away (2001); Gladiator (2000); Casablanca (1942); Pulp Fiction (1994)
+built 2026-12-01T22:36:32Z in 11s from https://qlever.cs.uni-freiburg.de/api/wikidata
+films kept: 77754 (min 5 Wikipedia languages); English title from Wikipedia for 1572, Italian for 556
+per decade: 1880s 7, 1890s 214, 1900s 603, 1910s 4591, 1920s 4417, 1930s 3808, 1940s 3572, 1950s 5396, 1960s 5491, 1970s 5607, 1980s 5997, 1990s 7241, 2000s 11468, 2010s 13496, 2020s 5846
+top: Madagascar (2005); Forrest Gump (1994); Titanic (1997); The Fox and the Hound (1981); The Godfather (1972); The Lion King (1994); Avatar (2009); Bad Cat (2016); Snow White and the Seven Dwarfs (1937); The Little Mermaid (1989); Toy Story (1995); The Matrix (1999); Bambi (1942); Shrek (2001); Frozen (2013); Spirited Away (2001); Dumbo (1941); Gladiator (2000); Casablanca (1942); Pulp Fiction (1994)
 --- log ---
-77472 films returned in 19s
+77868 films returned in 11s
